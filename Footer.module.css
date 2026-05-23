@@ -1,0 +1,7 @@
+.footer{background:var(--navbar-bg);border-top:1px solid var(--border);padding:2rem 3rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;transition:background 0.3s}
+.brand{color:var(--accent);font-weight:700;font-size:1.05rem}
+.copy{color:var(--text3);font-size:0.8rem}
+.links{display:flex;gap:1.2rem;flex-wrap:wrap}
+.link{color:var(--text3);font-size:0.8rem;text-decoration:none;transition:color 0.2s}
+.link:hover{color:var(--accent)}
+@media(max-width:600px){.footer{flex-direction:column;text-align:center;padding:1.5rem}}

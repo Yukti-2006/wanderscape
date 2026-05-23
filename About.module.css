@@ -1,0 +1,14 @@
+.hero{background:var(--hero-grad);padding:4rem 3rem 2.5rem;border-bottom:1px solid var(--border)}
+.title{font-size:2.4rem;font-weight:800;color:var(--text);margin-bottom:0.5rem}
+.accent{color:var(--accent)}.sub{color:var(--text2);font-size:0.95rem;max-width:500px;margin-bottom:2.5rem}
+.featureGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.2rem}
+.featureCard{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem;transition:border-color 0.2s,transform 0.2s}
+.featureCard:hover{border-color:var(--border-acc);transform:translateY(-4px)}
+.featureIcon{font-size:1.8rem;margin-bottom:0.8rem}.featureTitle{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:0.4rem}.featureDesc{font-size:0.84rem;color:var(--text2);line-height:1.65}
+.section{padding:4rem 3rem}.sectionTitle{font-size:1.85rem;font-weight:800;color:var(--text);margin-bottom:0.4rem}.sectionSub{color:var(--text2);font-size:0.92rem;margin-bottom:2rem}
+.teamGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1.2rem}
+.teamCard{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.5rem;text-align:center;transition:border-color 0.2s,transform 0.2s}
+.teamCard:hover{border-color:var(--border-acc);transform:translateY(-4px)}
+.avatar{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#ff7b00,#ffb347);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;color:#1a0800;margin:0 auto 0.9rem}
+.memberName{font-size:0.95rem;font-weight:700;color:var(--text);margin-bottom:3px}.memberRole{font-size:0.78rem;color:var(--text2)}
+@media(max-width:768px){.hero{padding:2.5rem 1.5rem}.section{padding:2.5rem 1.5rem}.featureGrid{grid-template-columns:1fr 1fr}}

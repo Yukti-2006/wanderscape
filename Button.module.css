@@ -1,0 +1,11 @@
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;border-radius:24px;transition:transform 0.2s,box-shadow 0.2s,opacity 0.2s;letter-spacing:0.3px}
+.btn_sm{padding:6px 16px;font-size:0.78rem}.btn_md{padding:10px 22px;font-size:0.88rem}.btn_lg{padding:13px 32px;font-size:1rem}.btn_full{width:100%}
+.btn_primary{background:linear-gradient(135deg,#ff7b00,#ffb347);color:#1a0800}
+.btn_primary:hover:not(.btn_disabled){transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,140,0,0.35)}
+.btn_outline{background:var(--bg3);border:1px solid var(--border-acc);color:var(--accent)}
+.btn_outline:hover:not(.btn_disabled){background:rgba(255,179,71,0.15);transform:translateY(-1px)}
+.btn_ghost{background:var(--bg3);border:1px solid var(--border);color:var(--text2)}
+.btn_ghost:hover:not(.btn_disabled){background:var(--border);color:var(--text)}
+.btn_danger{background:rgba(226,75,74,0.15);border:1px solid rgba(226,75,74,0.3);color:var(--error)}
+.btn_danger:hover:not(.btn_disabled){background:rgba(226,75,74,0.25)}
+.btn_disabled{opacity:0.45;cursor:not-allowed;transform:none!important}

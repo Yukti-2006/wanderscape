@@ -1,0 +1,32 @@
+.page{padding:3rem;max-width:860px;margin:0 auto}
+.back{background:var(--bg3);border:1px solid var(--border);color:var(--text2);padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85rem;font-family:'Poppins',sans-serif;margin-bottom:2rem;transition:all 0.2s}
+.back:hover{color:var(--accent);border-color:var(--border-acc)}
+.hero{display:flex;align-items:center;gap:1.5rem;margin-bottom:2.5rem}
+.avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#ff7b00,#ffb347);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.4rem;color:#1a0800;flex-shrink:0}
+.name{font-size:1.8rem;font-weight:800;color:var(--text)}.username{font-size:0.9rem;color:var(--accent);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-bottom:2.5rem}
+.card{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:1.4rem}
+.cardTitle{font-size:0.9rem;font-weight:700;color:var(--text);margin-bottom:1rem}
+.row{display:flex;justify-content:space-between;gap:1rem;margin-bottom:10px;font-size:0.82rem;flex-wrap:wrap}
+.row span{color:var(--text2)}.row strong{color:var(--text);text-align:right}
+.muted{color:var(--text2);font-style:italic;font-size:0.8rem}.link{color:var(--accent);text-decoration:none}
+.link:hover{text-decoration:underline}
+.postsSection{margin-top:1rem}.postsTitle{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:1rem}
+.postsList{display:flex;flex-direction:column;gap:10px}
+.postItem{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1rem 1.2rem;cursor:pointer;transition:border-color 0.2s,transform 0.2s}
+.postItem:hover{border-color:var(--border-acc);transform:translateX(4px)}
+.postTitle{font-size:0.9rem;font-weight:600;color:var(--text);margin-bottom:4px}.postBody{font-size:0.8rem;color:var(--text2)}
+.postHero{background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:2rem;margin-bottom:2rem}
+.badge{display:inline-block;background:var(--bg3);border:1px solid var(--border-acc);color:var(--accent);font-size:0.72rem;font-weight:700;padding:3px 12px;border-radius:12px;margin-bottom:1rem}
+.postHeading{font-size:1.5rem;font-weight:800;color:var(--text);margin-bottom:1.2rem;line-height:1.3}
+.authorRow{display:flex;align-items:center;gap:12px;margin-bottom:1.2rem}
+.authorAvatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#ff7b00,#ffb347);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.78rem;color:#1a0800;flex-shrink:0}
+.authorName{font-size:0.88rem;font-weight:700;color:var(--accent)}.authorEmail{font-size:0.75rem;color:var(--text2)}
+.postBodyText{font-size:0.92rem;color:var(--text2);line-height:1.8}
+.commentsSection{margin-top:1.5rem}.commentsTitle{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:1rem}
+.commentsList{display:flex;flex-direction:column;gap:10px}
+.comment{background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:1rem 1.2rem}
+.commentHead{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;flex-wrap:wrap;gap:4px}
+.commentName{font-size:0.85rem;font-weight:700;color:var(--text)}.commentEmail{font-size:0.75rem;color:var(--accent)}
+.commentBody{font-size:0.82rem;color:var(--text2);line-height:1.6}
+@media(max-width:768px){.page{padding:1.5rem}.grid{grid-template-columns:1fr}.hero{flex-direction:column;text-align:center}}

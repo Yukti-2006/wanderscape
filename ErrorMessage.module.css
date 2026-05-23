@@ -1,0 +1,2 @@
+.wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3rem 2rem;gap:1rem;background:rgba(226,75,74,0.06);border:1px solid rgba(226,75,74,0.2);border-radius:14px;margin:2rem 3rem}
+.icon{font-size:2rem}.msg{font-size:0.9rem;color:var(--error);text-align:center;max-width:320px}

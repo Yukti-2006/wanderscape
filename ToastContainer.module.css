@@ -1,0 +1,2 @@
+.container{position:fixed;top:80px;right:20px;z-index:9999;display:flex;flex-direction:column;gap:10px;pointer-events:none}
+@media(max-width:480px){.container{right:12px;left:12px;top:72px}}

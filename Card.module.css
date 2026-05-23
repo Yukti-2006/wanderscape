@@ -1,0 +1,11 @@
+.card{background:var(--card-bg);border:1px solid var(--border);border-radius:18px;overflow:hidden;transition:transform 0.28s,border-color 0.28s,box-shadow 0.28s;cursor:pointer;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-7px);border-color:var(--border-acc);box-shadow:0 18px 44px rgba(0,0,0,0.2)}
+.imgWrap{position:relative;height:190px;overflow:hidden;flex-shrink:0}
+.img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.4s}
+.card:hover .img{transform:scale(1.07)}
+.badge{position:absolute;top:12px;left:12px;background:rgba(0,0,0,0.6);backdrop-filter:blur(5px);color:var(--accent);font-size:0.7rem;font-weight:700;padding:3px 11px;border-radius:12px;letter-spacing:1.2px}
+.body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.title{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:6px}
+.description{font-size:0.82rem;color:var(--text2);line-height:1.55;flex:1;margin-bottom:1rem}
+.footer{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
+.rating{font-size:0.8rem;color:var(--accent);font-weight:600}
